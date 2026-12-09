@@ -15,7 +15,7 @@
 
 ### 🧭 Sobre mim
 
-Sou estudante do 1º semestre de **Ciência de Dados e Machine Learning** no **UniCEUB**, com dedicação prática desde o início da graduação. Já desenvolvi **quatro projetos autorais** cobrindo todo o ciclo de análise de dados — extração e limpeza (ETL), análise exploratória (EDA), estatística descritiva e visualização — e venho aprofundando meus estudos em **Inteligência Artificial aplicada a dados**.
+Sou estudante do 1º semestre de **Ciência de Dados e Machine Learning** no **UniCEUB**, com dedicação prática desde o início da graduação. Já desenvolvi **seis projetos de dados** cobrindo todo o ciclo de análise de dados — extração e limpeza (ETL), análise exploratória (EDA), estatística descritiva e visualização — e venho aprofundando meus estudos em **Inteligência Artificial aplicada a dados**.
 
 Falo **inglês fluente** e busco uma posição na área de TI com foco em **Dados e IA** para aplicar e expandir meus conhecimentos técnicos em ambiente profissional.
 
@@ -31,15 +31,30 @@ Centro Universitário de Brasília (UniCEUB) — Presencial
 
 ### 🚀 Projetos em Destaque
 
-#### 📊 [Análise da Classificação Indicativa de Jogos Eletrônicos no Brasil](#)
-*Projeto Final — Introdução à Ciência de Dados*
+#### 🔧 [ETL e Visualização de Dados — Rede de Oficinas Automotivas](https://github.com/vitorcalasans-tech/analise-oficinas-etl)
+*Projeto prático — Ciência de Dados*
+Pipeline de ETL e análise exploratória em uma base "suja" de **50.000 ordens de serviço**.
+- 🧹 Tratou 6 problemas de qualidade (linhas vazias, cidades despadronizadas, valores em texto, datas inválidas, duplicatas, quantidades negativas)
+- ✅ Base final com **49.055 registros válidos**
+- 📊 Faturamento por oficina, serviços mais realizados e demanda mensal em 6 gráficos
+`Python` `Pandas` `Matplotlib` `Jupyter Notebook`
+
+#### 💊 [Análise de Vendas e Classificação com Machine Learning — Farmácias Vida+](https://github.com/vitorcalasans-tech/analise-farmacias-vida-ml)
+*Desenvolvimento para Ciência de Dados I*
+Análise de **50.000 vendas** (~R$ 8,1 milhões) e classificação de vendas em Alto ou Baixo Valor.
+- 🤖 KNN e Árvore de Decisão com separação treino/teste estratificada
+- 🔍 Identificou vazamento de informação: a classe era uma regra direta das variáveis de entrada
+`Python` `Pandas` `Scikit-learn` `Matplotlib` `Seaborn`
+
+#### 📊 [Análise da Classificação Indicativa de Jogos Eletrônicos no Brasil](https://github.com/vitorcalasans-tech/Analise_Jogos)
+*Projeto Final em grupo — Introdução à Ciência de Dados*
 Análise de base pública do Ministério da Justiça (ClassInd) sobre classificação etária de jogos, investigando a evolução de conteúdos sensíveis ao longo de décadas.
 - 📈 Identificou aumento expressivo de descritores de conteúdo sensível a partir de 2014/2015
 - 🎮 Mapeou a transição de plataformas dominantes (PC → PlayStation/Xbox)
 - ✅ Mensurou **76,9%** de concordância entre classificação pretendida e atribuída
 `Python` `Pandas` `NumPy` `Matplotlib` `Seaborn` `Jupyter Notebook`
 
-#### 🎮 [Análise Exploratória de Dados — Mercado de Jogos (Steam)](#)
+#### 🎮 [Análise Exploratória de Dados — Mercado de Jogos (Steam)](https://github.com/vitorcalasans-tech/Steam-Analysis)
 *Avaliação Prática — Ciência de Dados (Mai/2026)*
 EDA completa sobre o catálogo de jogos da Steam, com integração automatizada de dados via API do Kaggle e engenharia de variáveis (taxa de aprovação, faixas de preço, estimativa de proprietários).
 - 💰 Insights de precificação por gênero
@@ -47,19 +62,17 @@ EDA completa sobre o catálogo de jogos da Steam, com integração automatizada 
 - 🏆 Mapeamento do "prêmio de preço" de jogos aclamados pela crítica
 `Python` `Pandas` `NumPy` `Matplotlib` `Seaborn` `Kagglehub` `Google Colab`
 
-#### 🏛️ [Análise e Pipeline de ETL — Emendas Parlamentares (2014–2025)](#)
+#### 🏛️ [Análise e Pipeline de ETL — Emendas Parlamentares (2014–2025)](https://github.com/vitorcalasans-tech/Analise_Emendas_Parlamentares)
 *Atividade — Introdução à Ciência de Dados*
 Diagnóstico de qualidade em base pública com **88.596 registros**, identificando inconsistências de tipagem e dados ausentes mascarados como texto.
 - 🔧 Pipeline de ETL completo: limpeza, tratamento de nulos e duplicatas, criação de variáveis derivadas
 - 📤 Exportação estruturada em JSON para consumo por outras aplicações
 `Python` `Pandas` `PyArrow/Fastparquet` `Git` `Google Colab`
 
-#### 🧮 [Cálculo Simbólico de Determinante e Matriz Inversa em Python](#)
+#### 🧮 Cálculo Simbólico de Determinante e Matriz Inversa em Python
 *Trabalho em dupla — Álgebra Linear*
 Implementação modular em Python para cálculo simbólico de determinante e matriz inversa de uma matriz 4x4, com verificação analítica e numérica dos resultados.
 `Python` `SymPy` `NumPy`
-
-> 💡 *Substitua os links `#` acima pelas URLs dos respectivos repositórios assim que estiverem publicados.*
 
 ---
 
